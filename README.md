@@ -16,11 +16,6 @@
 
 <br>
 
-### About
-
-<!-- Swap this paragraph for the "Currently" version if you want it -->
-Building applied AI systems and the backends behind them, and testing them until they're proven to work. Maths earns its place when it models the real problem.
-
 ### Writing
 
 **[The Unlicensed Builder](https://medium.com/@pwmndpvhj/the-unlicensed-builder-on-ai-craft-and-the-things-we-ship-without-understanding-d4cba797fb0c)**: On building with AI, and the gap between shipping something and understanding it.
