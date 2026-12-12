@@ -2,7 +2,7 @@
 
 <h1>DENZEL CHINGODZA</h1>
 
-<strong>Software Engineer · Backend, Applied AI & ML · Cape Town</strong>
+<strong>HELLO WORLD</strong>
 <br><br>
 <a href="https://www.denzelchingodza.com/"><b>Portfolio</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
